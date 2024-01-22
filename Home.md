@@ -1,5 +1,4 @@
-Welcome to the scientific wiki!
-List of possible EnVar test experiments to improve its performance:
+**List of possible EnVar test experiments to improve its performance:**
 Issues found so far: tendency of too few clouds/two weak precipitation events
 - Try pure lagged C-LAEF1k EPS without global members.
 - try to run global downscaled EPS members with very short 001 to see if this leads to better increments
