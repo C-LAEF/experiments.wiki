@@ -7,7 +7,7 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - test hybrid instead of pure EnVar? 
 - add more observations: RADAR/SAT/CONV/GNSS (VARBC not available in cy46 OOPS -> switch to higher cycle?) 
 
-not EnVar specific tests:
+**not EnVar specific tests:**
 - 2m issue in Minimization with LBLVAR; the observations are treated as if on lowest model level - consider solution from AROME-RUC (updated clim files)
 - avoid double usage of 2m discrepencies: Right now the 2m deviations are used in atmosphere and OI soil twice without taking into account the related correction of soil/atmosphere in the other branch of DA - this might lead to over correction (not EnVar specific)
  
