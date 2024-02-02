@@ -1,8 +1,8 @@
 ******List of possible EnVar test experiments to improve its performance:******
 Issues found so far: tendency of too few clouds/two weak precipitation events
-1. Get 3D-Var/EnVar in cy48t3/cy49t1 working: Compare jason files (48) and get envar running(AT) /check if it is running (SI), BATOR/IOASSIGN binaries for cy49 needed, OOPS is already existing, namelists 49?
+1. Get 3D-Var/EnVar in cy48t3/cy49t1 working: Compare jason files (48) and get envar running(AT) /check if it is running (SI), BATOR/IOASSIGN binaries for cy49 needed, OOPS is already existing, namelists/other things for 49?
 2. Consolidate pack for atmospheric DA
-
+3. Integrate new cycle in scripting system
 - Try pure lagged C-LAEF1k EPS without global members (this was often unstable in early stage of C-LAEF1k). Compare to current setting.
 - try to run global downscaled EPS members with very short 001 (cheap 1k EPS) to see if this leads to better increments especially over the mountains.
 - Can we add differences from C-LAEF 2.5km instead of global stuff? Would it be feasible?
@@ -24,5 +24,6 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - 2m diagnostics: check modifications of Jan Masek; where to go? CANOPY+/Geleyn/DIAN/other...
 - snow initialisation?
 - soil DA check observation number compared to ECMWF bufr data (do we use everything?)
+
 *** dynamics 
 - sensitivity to resolution (Nika)
