@@ -12,11 +12,17 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - add more observations: RADAR/SAT/CONV/GNSS (VARBC not available in cy46 OOPS -> switch to higher cycle?)
 - Find out how EnVar can run on all members efficiently (with ACCORD partners). One OOPS call for everything (ensemble init) enough? 
 
-**not EnVar specific tests:**
+**not EnVar specific DA tests:**
+ 1. check B-Matrix (might be corrupt); rerun FESTAT with additional differences from winter
 - check observation impact in 3D-Var (results are currently not good for RR in first hours)
-- check B-Matrix add winter differences if available...
 - 2m issue in Minimization with LBLVAR=T/F; the observations are treated as if on lowest model level - consider solution from AROME-RUC (updated clim files and LBLVAR=F)
 - avoid double usage of 2m increments CANARI+atmo: Right now the 2m deviations are used in atmosphere and OI soil twice without taking into account the related correction of soil/atmosphere in the other branch of DA - this might lead to over correction (not EnVar specific)
 - 2m diagnostics: Dian scheme? Corrected Geleyn scheme (CHMI did some fix for SURFEX T-> static energy)? slight adaptation of exchange coefficients according to AROME-RUC... 
+*** Observations ****
+
+*** surface ***
+- 2m diagnostics: check modifications of Jan Masek; where to go? CANOPY+/Geleyn/DIAN/other...
 - snow initialisation?
- 
+- soil DA check observation number compared to ECMWF bufr data (do we use everything?)
+*** dynamics 
+- sensitivity to resolution (Nika)
