@@ -20,7 +20,7 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - 2m diagnostics: Dian scheme? Corrected Geleyn scheme (CHMI did some fix for SURFEX T-> static energy)? slight adaptation of exchange coefficients according to AROME-RUC... 
 ***** Observations ******
 
-***** surface *****
+*****surface*****
 - 2m diagnostics: check modifications of Jan Masek; where to go? CANOPY+/Geleyn/DIAN/other...
 - snow initialisation?
 - soil DA check observation number compared to ECMWF bufr data (do we use everything?)
