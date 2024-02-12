@@ -25,5 +25,5 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - snow initialisation?
 - soil DA check observation number compared to ECMWF bufr data (do we use everything?)
 
-*** dynamics 
-- sensitivity to resolution (Nika)
+***dynamics**** 
+- sensitivity to resolution (Nika ARSO)
