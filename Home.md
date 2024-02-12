@@ -17,12 +17,11 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 - check observation impact in 3D-Var (results are currently not good for RR in first hours)
 - 2m issue in Minimization with LBLVAR=T/F; the observations are treated as if on lowest model level - consider solution from AROME-RUC (updated clim files and LBLVAR=F)
 - avoid double usage of 2m increments CANARI+atmo: Right now the 2m deviations are used in atmosphere and OI soil twice without taking into account the related correction of soil/atmosphere in the other branch of DA - this might lead to over correction (not EnVar specific)
-- 2m diagnostics: Dian scheme? Corrected Geleyn scheme (CHMI did some fix for SURFEX T-> static energy)? slight adaptation of exchange coefficients according to AROME-RUC... 
 ***** Observations ******
 
 *****surface*****
-- 2m diagnostics: check modifications of Jan Masek; where to go? CANOPY+/Geleyn/DIAN/other...
-- snow initialisation?
+- 2m diagnostics: check modifications of Jan Masek; where to go? CANOPY+/Geleyn/DIAN/other... (adaptation of exchange coeff. in AROME-RUC)
+- snow initialisation? Use AROME-RUC approach? additional satellite data like NESDIS?
 - soil DA check observation number compared to ECMWF bufr data (do we use everything?)
 
 ***dynamics**** 
