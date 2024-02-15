@@ -1,9 +1,18 @@
-# Which member do we need
-1. Controlrun as it is in February 2024
-2. Controlrun with new B-Matrix
-3. Member with Radar assimilation/nudging
+# Which member do we need 
 
+(not necessarily all at the same time!!!!)
 
+1. REF: Controlrun as it is in February 2024 including new B-Matrix
+2. REF + old B-Matrix
+3. REF + Radar refl. Assimilation
+4. REF + Radar refl + dow assimilation
+5. REF + LHN
+6. REF + GNSS
+7. REF + full assim (Sat, GNSS, etc.) excl. radar
+8. REF + modified dyn setup
+9. REF + CANOPY
+10.REF + full assim + radar
+11.REF + full assim + radar using EnVar ? 
 
 ## Add informations required for the different member
 - New B-Matrix can be found here: /home/kii/AROME/results/CLAEF1km_FESTAT_new2
