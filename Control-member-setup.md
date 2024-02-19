@@ -12,6 +12,7 @@
 8. REF + modified dyn setup
 9. REF + CANOPY
 10.REF + full assim + radar
+
 11.REF + full assim + radar using EnVar ? 
 
 ## Add informations required for the different member
