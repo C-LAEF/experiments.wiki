@@ -11,8 +11,8 @@
 7. REF + full assim (Sat, GNSS, etc.) excl. radar
 8. REF + modified dyn setup
 9. REF + CANOPY
-10.REF + full assim + radar
-11.REF + full assim + radar using EnVar ? 
+10. REF + full assim + radar
+11. REF + full assim + radar using EnVar ? 
 
 ## Add informations required for the different member
 - New B-Matrix can be found here: /home/kii/AROME/results/CLAEF1km_FESTAT_new2
