@@ -10,7 +10,7 @@
 6. REF + GNSS
 7. REF + full assim (Sat, GNSS, etc.) excl. radar
 8. REF + modified dyn setup
-9. REF + CANOPY
+9. REF + CANOPY [incl. mod. diag]
 10. REF + full assim + radar
 11. REF + full assim + radar using EnVar ? 
 
