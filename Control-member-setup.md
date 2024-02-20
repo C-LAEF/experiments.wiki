@@ -18,4 +18,4 @@
 - New B-Matrix can be found here: /home/kii/AROME/results/CLAEF1km_FESTAT_new2
 
 # Logfile
- - 20.2.2024 6 UTC: Member 00 now with new BMatrix, Member 01 with old BMatrix
+ - 20.2.2024 6 UTC: Member 00 now with new BMatrix, Member 01 with old BMatrix. Both initialized with same surface/atmosphere from 3 UTC run of the control Member.
