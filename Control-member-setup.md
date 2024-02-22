@@ -18,4 +18,5 @@
 - New B-Matrix can be found here: /home/kii/AROME/results/CLAEF1km_FESTAT_new2
 
 # Logfile
+ - 22.2.2024 09 UTC: Member 01 was run with all the perturbations. Fixed in 9 UTC run, and first guess from Member 00 is used to start from identical initial conditions.
  - 20.2.2024 6 UTC: Member 00 now with new BMatrix, Member 01 with old BMatrix. Both initialized with same surface/atmosphere from 3 UTC run of the control Member. VARBC files from Controlmember copied to Member 01
