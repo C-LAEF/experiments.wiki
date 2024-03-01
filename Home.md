@@ -26,7 +26,3 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 
 ***dynamics**** 
 - sensitivity to resolution (Nika ARSO)
-
-*******EPS*******
-- time lagged EPS: set-up E-Suite for C-LAEF 2.5km to test different settings and verify performance
-- flow dependent model perturbations: set-up E-Suite of C-LAEF 2.5km for February 2024)
