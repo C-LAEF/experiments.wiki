@@ -5,10 +5,10 @@
 1. REF: Controlrun as it is in February 2024 including new B-Matrix
 2. REF + old B-Matrix
 3. REF + Radar refl. Assimilation
-4. REF + Radar refl + dow assimilation
-5. REF + LHN
-6. REF + GNSS
-7. REF + full assim (Sat, GNSS, etc.) excl. radar
+4. REF + GNSS -> https://github.com/C-LAEF/claef_1k/issues/54
+5. REF + full assim (Sat, GNSS, etc.) excl. radar
+6. REF + LHN 
+7. REF + Radar refl + dow assimilation
 8. REF + modified dyn setup
 9. REF + CANOPY [incl. mod. diag]
 10. REF + full assim + radar
