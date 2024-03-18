@@ -9,7 +9,7 @@
 5. REF + full assim (Sat, GNSS, etc.) excl. radar
 6. REF + LHN 
 7. REF + Radar refl + dow assimilation
-8. REF + modified dyn setup
+8. REF + modified dyn setup (-> cubic or quadratic truncation?)
 9. REF + CANOPY [incl. mod. diag]
 10. REF + full assim + radar
 11. REF + full assim + radar using EnVar ? 
