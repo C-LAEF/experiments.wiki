@@ -4,6 +4,7 @@ Issues found so far: tendency of too few clouds/two weak precipitation events
 2. Consolidate pack for atmospheric DA
 3. Integrate new cycle in scripting system
 - Try pure lagged C-LAEF1k EPS without global members (this was often unstable in early stage of C-LAEF1k). Compare to current setting.
+- Try pure C-LAEF1k with all 50 members to serve as reference for other solutions
 - try to run global downscaled EPS members with very short 001 (cheap 1k EPS) to see if this leads to better increments especially over the mountains.
 - Can we add differences from C-LAEF 2.5km instead of global stuff? Would it be feasible?
 - investigate importance of lagged time (right now 00UTC from previous day is combined with latest +3h EPS members which leads to varying lagged times during the day; maybe try shifted ensemble instead.
